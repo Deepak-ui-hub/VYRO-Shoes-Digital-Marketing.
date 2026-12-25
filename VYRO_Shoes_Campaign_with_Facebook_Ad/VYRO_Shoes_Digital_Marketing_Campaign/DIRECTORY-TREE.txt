@@ -1,0 +1,28 @@
+VYRO_Shoes_Digital_Marketing_Campaign/
+│
+├── README.md
+├── VYRO_Campaign_Visual_Overview.png
+│
+├── 01-Strategy-and-Plan/
+│   ├── Campaign-Strategy.pdf
+│   ├── Content-Calendar.xlsx
+│   └── Budget-and-KPI-Tracker.xlsx
+│
+├── 02-Ad-Copy-and-Keywords/
+│   └── Google-Ads-and-Social-Media-Copy.pdf
+│
+└── 03-Adobe-Creatives/
+    ├── Instagram-Posts/
+    │   └── VYRO_Instagram_Creative_Concept.png
+    │
+    ├── Google-Display-Ads/
+    │   └── VYRO_Google_Display_Ad_Concept.png
+    │
+    ├── Facebook-Ads/
+    │   └── README.md
+    │
+    ├── LinkedIn-Banners/
+    │   └── VYRO_LinkedIn_Banner_Concept.png
+    │
+    └── Source-Files/
+        └── VYRO_Campaign_Overview_Board.png
